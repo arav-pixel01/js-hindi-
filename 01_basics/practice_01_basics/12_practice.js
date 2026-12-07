@@ -5,7 +5,7 @@ if(arr[i] == 2 ){
 count2++;
 }
 if(arr[i] == 4){
-count4++;
+count4++;\\ to count 4
 }
 }
 console.log(count2);
