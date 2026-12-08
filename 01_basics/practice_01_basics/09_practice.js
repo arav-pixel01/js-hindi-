@@ -5,7 +5,7 @@ let college = "GLA University"
 
 let marks = 56.898
 
-console.log(name);
+console.log(name);// print the name
 console.log(age);
 console.log(isStudent);
 console.log(marks);
