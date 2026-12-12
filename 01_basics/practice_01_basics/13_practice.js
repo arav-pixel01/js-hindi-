@@ -26,4 +26,4 @@ for(let i = 0; i < arr.length; i++){
 }
 
 console.log("Total Prime:", count);
-console.log("Sum:", sum);
+console.log("Sum:", sum);//sum
