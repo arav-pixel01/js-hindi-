@@ -9,7 +9,7 @@ prefer not to use var
 because of issue in block scope and functional scope
 */
 accountEmail = "jane@example.com"
-accountPassword = "212121"
+accountPassword = "212121"// password
 accountCity = "Bengaluru" 
 
 console.log(accountId);//144553
