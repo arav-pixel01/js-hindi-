@@ -12,5 +12,5 @@ accountEmail = "jane@example.com"
 accountPassword = "212121"// password
 accountCity = "Bengaluru" 
 
-console.log(accountId);//144553
+console.log(accountId);
 console.table([accountId, accountEmail, accountPassword, accountCity]);
