@@ -10,7 +10,7 @@ console.log(age);
 console.log(isStudent);
 console.log(marks);
 
-console.log(typeof name);
+console.log(typeof name);\\string
 console.log(typeof age);
 console.log(typeof isStudent);
 console.log(typeof marks);
