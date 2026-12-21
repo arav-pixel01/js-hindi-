@@ -1,0 +1,10 @@
+let a = 15;
+let b = 4;
+let result1 = a + b * 2;
+let result2 = (a + b) * 2;
+let result3 = a % b + 3;
+let result4 = a ** 2 / b;
+console.log(result1);
+console.log(result2);
+console.log(result3);
+console.log(result4);
