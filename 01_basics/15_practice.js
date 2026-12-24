@@ -1,5 +1,5 @@
 let username = "Arav";
-let password = 12345;
+let password = 12345;//pass
 let otp = true;
 
 // AND Operator
