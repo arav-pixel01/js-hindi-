@@ -9,7 +9,32 @@ const user = {
 
 }
 
-user.welcomeMessage()
+//user.welcomeMessage()
 
-user.username="sam"
-user.welcomeMessage()
+//user.username="sam"
+//user.welcomeMessage()
+
+console.log(this);
+
+//function chai{
+  //  let username="hitesh"
+    //console.log(this);
+//}
+
+//chai()
+const chai = () => {
+     let username="hitesh"
+    console.log(this);
+}
+
+chai()
+
+const addTwo = (num1,num2) => {
+    return num1+num2;
+}
+
+console.log(addTwo(3,4))
+
+//second method implicit return
+const addTwo = (num1,num2) =>  num1+num2;
+
